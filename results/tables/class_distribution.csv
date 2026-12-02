@@ -1,0 +1,13 @@
+split,label,count,percentage
+train,neutral,971,14.77
+train,negative,2469,37.56
+train,positive,1824,27.75
+train,ambiguous,1309,19.91
+validation,neutral,128,15.55
+validation,negative,304,36.94
+validation,positive,236,28.68
+validation,ambiguous,155,18.83
+test,neutral,118,14.39
+test,negative,339,41.34
+test,positive,227,27.68
+test,ambiguous,136,16.59

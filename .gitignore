@@ -25,10 +25,17 @@ data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 
-# Trained models
+# Hugging Face cache
+.cache/
+huggingface/
+
+# Model outputs
 models/
 checkpoints/
 wandb/
+
+# Environment files
+.env
 
 # Temporary files
 *.tmp
