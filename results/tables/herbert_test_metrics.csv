@@ -1,0 +1,2 @@
+model,accuracy,balanced_accuracy,f1_macro,max_length,epochs,learning_rate
+HerBERT,0.8926829268292683,0.8762290927951659,0.8775101819687451,256,3,2e-05

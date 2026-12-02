@@ -1,0 +1,5 @@
+example,approximation_error
+positive_correct,-0.03043365478515625
+negative_correct,0.04582500457763672
+ambiguous_correct,-0.020671367645263672
+ambiguous_as_negative,0.10280609130859375

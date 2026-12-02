@@ -32,6 +32,7 @@ huggingface/
 # Model outputs
 models/
 checkpoints/
+herbert_checkpoints/
 wandb/
 
 # Environment files
