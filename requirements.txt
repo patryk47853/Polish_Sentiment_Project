@@ -5,3 +5,8 @@ matplotlib
 seaborn
 datasets
 pyarrow
+transformers
+evaluate
+accelerate
+torch
+captum
