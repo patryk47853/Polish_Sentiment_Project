@@ -1,0 +1,2 @@
+model,best_C,class_weight,accuracy,balanced_accuracy,f1_macro,number_of_features
+TF-IDF + Logistic Regression,10.0,none,0.8146341463414634,0.785155120645108,0.7937132038135307,50000
